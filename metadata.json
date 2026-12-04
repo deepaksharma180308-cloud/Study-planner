@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate – Smart Student Study Planner",
+  "description": "A modern student study planner for organizing daily study sessions, managing assignments, tracking completed tasks, and monitoring academic productivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
