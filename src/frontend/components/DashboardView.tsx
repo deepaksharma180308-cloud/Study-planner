@@ -117,8 +117,8 @@ export function DashboardView({ onNewTask, onViewTask, onEditTask }: DashboardVi
             {todaysSchedule.length > 0
               ? `You have ${todaysSchedule.length} study ${
                   todaysSchedule.length === 1 ? 'session' : 'sessions'
-                } scheduled for today.`
-              : 'No study sessions scheduled for today yet. Add a task to stay on pace.'}
+                } scheduled for today.Keep up the great work!`
+              : 'No study sessions scheduled for today yet. Start small, stay consistent, and achieve your goals.'}
           </p>
         </div>
 
@@ -163,6 +163,11 @@ export function DashboardView({ onNewTask, onViewTask, onEditTask }: DashboardVi
           </p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
             {stats.completionPct}% overall completion
+            {stats.completionPct === 100
+            ? ' · Excellent work!'
+            : stats.completionPct >= 50
+              ? ' · Great progress!'
+              : ' · Keep pushing forward!'}
           </p>
         </div>
 
